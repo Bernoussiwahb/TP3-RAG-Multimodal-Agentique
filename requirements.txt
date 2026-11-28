@@ -1,0 +1,12 @@
+torch
+torchvision
+pymupdf
+open-clip-torch
+chromadb>=1,<2
+langchain>=1,<2
+langchain-openai>=1,<2
+langgraph>=1,<2
+openai
+pillow
+numpy
+ipykernel
